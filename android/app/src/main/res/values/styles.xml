@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_surface">#F8FBFF</color>
+
+    <style name="LightWindow" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/launch_surface</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Android 7 and 8.0 have white navigation icons only. -->
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+    <style name="NormalTheme" parent="LightWindow" />
+    <style name="LaunchTheme" parent="NormalTheme">
+        <item name="android:windowBackground">@drawable/launch_legacy</item>
+    </style>
+</resources>
